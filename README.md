@@ -23,6 +23,8 @@ The app creates its SQLite database (`business_platform.db`) on the first start 
 
 ## Run it
 
+> **Note:** the project does not build with the current Ivy 1.x package (checked in December 2026): the compiler can't find the `Ivy` namespace. The steps below work again once the package reference is fixed.
+
 You need the [.NET 9 SDK](https://dotnet.microsoft.com/download/dotnet/9.0).
 
 ```sh
